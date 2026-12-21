@@ -1,11 +1,29 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"form-desc": "نویں صفحے شروع کرݨ کیتے ہک [[Special:Form|فارم انٹرفیس]]",
 	"form": "نواں ورقہ شروع کرو",
+	"form-captcha-error": "CAPTCHA نقص",
+	"form-pick-form": "او صفحے دی ونکی چݨو جیڑھا تساں فارم راہیں بݨاوݨ چاہندے ہو۔",
+	"form-no-name": "کوئی فارم ناں کائنی",
+	"form-no-name-text": "تساں فارم ناں ݙیوݨا پوسے، جیویں \"Special:Form/Nameofform\"۔",
+	"form-bad-name": "ماڑا فارم ناں",
+	"form-bad-name-text": "ایں ناں دا کوئی فارم کائنی۔",
 	"form-pattern": "$1ـ شکل",
+	"form-title-pattern": "نواں $1 شامل کرو",
 	"form-save": "بچاؤ",
-	"form-article-exists": "ورقہ ہے پیا"
+	"form-index-mismatch-title": "ناں نمونہ اتے سانچہ میل کائنی",
+	"form-index-mismatch": "ایں فارم دے ناں نمونے اتے سانچے اشاریہ $1 توں شروع تھی کے میل کائنی کھاندے۔",
+	"form-article-exists": "ورقہ ہے پیا",
+	"form-article-existstext": "صفحہ [[$1]] پہلاں موجود ہے۔",
+	"form-bad-page-name": "خراب صفحہ ناں",
+	"form-bad-page-name-text": "جیڑھا فارم ڈیٹا تساں لکھیا ہے او خراب صفحہ ناں، \"$1\"، بݨیندے۔",
+	"form-required-field-error": "ایں فارم کیتے {{PLURAL:$2|خانہ $1 ضروری ہے|خانے $1 ضروری ہن}}۔ مہربانی کرکے {{PLURAL:$2|اوکوں|انہاں کوں}} بھرو۔",
+	"form-save-summary": "[[Special:Form/$1|فارم $1]] ورت کے نواں صفحہ",
+	"form-save-error": "فارم محفوظ کرݨ وچ نقص",
+	"form-save-error-text": "صفحہ '$1' محفوظ کریندے ویلے نامعلوم نقص تھیا۔"
 }
